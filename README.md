@@ -1,4 +1,4 @@
-# Project 4: Cross-Platform Expense Tracker
+# Cross-Platform Expense Tracker
 
 ## 🎯 Project Overview
 
